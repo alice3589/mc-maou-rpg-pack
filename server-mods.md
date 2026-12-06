@@ -1,7 +1,7 @@
-# サーバーに入れる mod 一覧（v2.4.0）
+# サーバーに入れる mod 一覧（v2.5.0）
 
-Forge **1.20.1-47.4.x** のサーバーの `mods` フォルダに、下の **18個** を入れます。
-配布用の bat が入れる 30個から、クライアント（各自の PC）専用の 12個を除いたものです。
+Forge **1.20.1-47.4.x** のサーバーの `mods` フォルダに、下の **20個** を入れます。
+配布用の bat が入れる 32個から、クライアント（各自の PC）専用の 12個を除いたものです。
 
 > この一覧は `make-server-mods.py` が `install-maou-rpg.bat` の mod リストから作っています。
 > `python make-server-mods.py --out フォルダ` で、この jar 一式（とその zip）も作れます。
@@ -28,6 +28,8 @@ ftb-library-forge-2001.2.13.jar
 ftb-ultimine-forge-2001.1.8.jar
 LMML-1.20.1-8.3.1-Forge.jar
 LMRB-1.20.1-8.11.1-Forge.jar
+mezz_config-1.20.1-forge-0.7.1.jar
+jei-1.20.1-forge-15.75.0.244.jar
 urushi-1.20.1-6.7.0.jar
 ```
 
@@ -50,7 +52,9 @@ urushi-1.20.1-6.7.0.jar
 | 15 | [ftb-ultimine-forge-2001.1.8.jar](https://mediafilez.forgecdn.net/files/7880/472/ftb-ultimine-forge-2001.1.8.jar) | `c2a1eb72c36ad067faafbff4e1618c4db906de74` |
 | 16 | [LMML-1.20.1-8.3.1-Forge.jar](https://github.com/SistrScarlet/LittleMaidModelLoader-Architectury/releases/download/v8.3.1/LMML-1.20.1-8.3.1-Forge.jar) | `a3c3cf051dc6617338682e681ef2f90205c61c9f` |
 | 17 | [LMRB-1.20.1-8.11.1-Forge.jar](https://github.com/SistrScarlet/LittleMaidReBirth-Architectury/releases/download/v8.11.1/LMRB-1.20.1-8.11.1-Forge.jar) | `7b6da1ab000f61d77e12d8b08c96ab29b0dbd727` |
-| 18 | [urushi-1.20.1-6.7.0.jar](https://mediafilez.forgecdn.net/files/9235/710/urushi-1.20.1-6.7.0.jar) | `5f9be08bf26b7750029aed63d7d4c20688e7065f` |
+| 18 | [mezz_config-1.20.1-forge-0.7.1.jar](https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar) | `10e5446b633bd264e5e61de8e115f6dac4d8062d` |
+| 19 | [jei-1.20.1-forge-15.75.0.244.jar](https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar) | `b937806f542099faf1b8df9b88ab425158a55183` |
+| 20 | [urushi-1.20.1-6.7.0.jar](https://mediafilez.forgecdn.net/files/9235/710/urushi-1.20.1-6.7.0.jar) | `5f9be08bf26b7750029aed63d7d4c20688e7065f` |
 
 ## 入れない mod（クライアント専用）
 

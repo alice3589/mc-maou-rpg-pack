@@ -17,7 +17,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-$PackVersion = '2.4.0'
+$PackVersion = '2.5.0'
 $McVersion   = '1.20.1'
 $ForgeBuild  = '47.4.29'
 $ForgeSha1   = '5061de68499474cc8eeeede3d794afb063dd3e6d'
@@ -63,6 +63,8 @@ $Mods = @(
     @('kotlinforforge-4.12.0-all.jar', 'https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar', '962fdb760409d6d71cbf079235f1ca94e3863a22'),
     @('libIPN-forge-1.20-4.0.2.jar', 'https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar', '3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5'),
     @('InventoryProfilesNext-forge-1.20-1.10.20.jar', 'https://cdn.modrinth.com/data/O7RBXm3n/versions/CrtAI3P9/InventoryProfilesNext-forge-1.20-1.10.20.jar', '979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf'),
+    @('mezz_config-1.20.1-forge-0.7.1.jar', 'https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar', '10e5446b633bd264e5e61de8e115f6dac4d8062d'),
+    @('jei-1.20.1-forge-15.75.0.244.jar', 'https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar', 'b937806f542099faf1b8df9b88ab425158a55183'),
     @('urushi-1.20.1-6.7.0.jar', 'https://mediafilez.forgecdn.net/files/9235/710/urushi-1.20.1-6.7.0.jar', '5f9be08bf26b7750029aed63d7d4c20688e7065f')
 )
 $Shader = @('ComplementaryUnbound_r5.10.zip', 'https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip', '7a9a6b667b89d6b442837c5c367cd6cc8356b400')
